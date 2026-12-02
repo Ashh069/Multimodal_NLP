@@ -1,0 +1,62 @@
+{
+  "calibration": {
+    "T": 1.28,
+    "val": {
+      "nll_raw": 0.44369438229984254,
+      "nll_cal": 0.4356125550483898,
+      "ece_raw": 0.02772214606973964,
+      "ece_cal": 0.023394127666830286
+    },
+    "test": {
+      "nll_raw": 0.4596282253791158,
+      "nll_cal": 0.44964398302334774,
+      "ece_raw": 0.038216254751872306,
+      "ece_cal": 0.021257718098059795
+    }
+  },
+  "selective": {
+    "policy": "UNCERTAIN if max(P,1-P) < 0.755 after temperature scaling (T=1.28); tau chosen on validation for >= 0.9 selective accuracy",
+    "note": "UNCERTAIN is a system decision, not a Fakeddit label",
+    "tau": 0.755,
+    "val": {
+      "coverage": 0.5902079141515761,
+      "n_accepted": 1760,
+      "n_uncertain": 1222,
+      "full_accuracy": 0.8024815560026828,
+      "full_macro_f1": 0.8010034810834695,
+      "selective_accuracy": 0.9011363636363636,
+      "selective_macro_f1": 0.9003125000000001,
+      "accuracy_within_uncertain": 0.660392798690671,
+      "errors_total": 589,
+      "errors_kept_confident": 174,
+      "errors_moved_to_uncertain": 415,
+      "correct_moved_to_uncertain": 807,
+      "uncertain_rate_true_REAL": 0.41346153846153844,
+      "uncertain_rate_true_FAKE": 0.4067484662576687,
+      "aurc": 0.0878764671822946,
+      "auroc_confidence_for_correctness": 0.7471246426866135,
+      "mean_conf_correct": 0.8162152767181396,
+      "mean_conf_wrong": 0.6831801533699036
+    },
+    "test": {
+      "coverage": 0.5874079035498996,
+      "n_accepted": 1754,
+      "n_uncertain": 1232,
+      "full_accuracy": 0.7890154052243804,
+      "full_macro_f1": 0.7869215660955668,
+      "selective_accuracy": 0.887115165336374,
+      "selective_macro_f1": 0.8859405050919065,
+      "accuracy_within_uncertain": 0.6493506493506493,
+      "errors_total": 630,
+      "errors_kept_confident": 198,
+      "errors_moved_to_uncertain": 432,
+      "correct_moved_to_uncertain": 800,
+      "uncertain_rate_true_REAL": 0.4171597633136095,
+      "uncertain_rate_true_FAKE": 0.408812729498164,
+      "aurc": 0.09480797503258967,
+      "auroc_confidence_for_correctness": 0.7454914167138276,
+      "mean_conf_correct": 0.8138885498046875,
+      "mean_conf_wrong": 0.6834514141082764
+    }
+  }
+}

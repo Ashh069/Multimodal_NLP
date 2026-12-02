@@ -1,0 +1,4 @@
+group,heldout_subreddits,train_rows_used,val_rows_used,heldout_test_REAL,heldout_test_FAKE,heldout_all_REAL,heldout_all_FAKE,frac_heldout_titles_seen_in_train_or_val
+G1_news_sources,"usnews, usanews, theonion, waterfordwhispersnews",16420,2463,338,184,2926,1692,0.0009
+G2_image_sources,"pic, misleadingthumbnails, confusing_perspective",16938,2523,169,290,1463,2514,0.0013
+G3_unseen_category_photoshop,"photoshopbattles, psbattle_artwork",17905,2668,169,145,1463,1257,0.004

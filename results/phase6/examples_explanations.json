@@ -1,0 +1,229 @@
+[
+  {
+    "group": "REAL (confident, correct)",
+    "id": "2h12q4",
+    "title": "my friends catching something",
+    "true_label": "REAL",
+    "true_6way": "True",
+    "decision": "REAL",
+    "p_fake_calibrated": 0.176,
+    "confidence": 0.824,
+    "text_evidence_toward_FAKE": [
+      "my"
+    ],
+    "text_evidence_toward_REAL": [
+      "catching",
+      "friends",
+      "something"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-centre (top-10 of 49 cells hold 74% of the map)",
+    "p_fake_text_only_view": 0.55,
+    "p_fake_image_only_view": 0.127,
+    "change_if_image_removed": 0.374,
+    "change_if_text_removed": -0.05,
+    "views_disagree": true,
+    "clip_similarity": 0.24,
+    "clip_low_similarity": true,
+    "modalities_used": "text + image",
+    "explanation": "Decision: REAL (calibrated P(FAKE) = 0.18, confidence 0.82, above the confidence threshold). Title words pushing toward FAKE: my; toward REAL: catching, friends, something. Removing the image changes P(FAKE) by +0.37; removing the title changes it by -0.05. The image heatmap concentrates in the middle-centre. The text-only and image-only views DISAGREE; CLIP image-title similarity is 0.24 (below the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "REAL (confident, correct)",
+    "id": "5f4l8z",
+    "title": "nopd one person dead nine others injured after shooting on bourbon street",
+    "true_label": "REAL",
+    "true_6way": "True",
+    "decision": "REAL",
+    "p_fake_calibrated": 0.052,
+    "confidence": 0.948,
+    "text_evidence_toward_FAKE": [
+      "others",
+      "after"
+    ],
+    "text_evidence_toward_REAL": [
+      "street",
+      "nopd",
+      "injured"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-centre (top-10 of 49 cells hold 77% of the map)",
+    "p_fake_text_only_view": 0.097,
+    "p_fake_image_only_view": 0.506,
+    "change_if_image_removed": 0.045,
+    "change_if_text_removed": 0.454,
+    "views_disagree": true,
+    "clip_similarity": 0.353,
+    "clip_low_similarity": false,
+    "modalities_used": "text + image",
+    "explanation": "Decision: REAL (calibrated P(FAKE) = 0.05, confidence 0.95, above the confidence threshold). Title words pushing toward FAKE: others, after; toward REAL: street, nopd, injured. Removing the image changes P(FAKE) by +0.04; removing the title changes it by +0.45. The image heatmap concentrates in the middle-centre. The text-only and image-only views DISAGREE; CLIP image-title similarity is 0.35 (within the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "FAKE (confident, correct)",
+    "id": "bx10pb",
+    "title": "f l e x i b l e w o m a n",
+    "true_label": "FAKE",
+    "true_6way": "Misleading",
+    "decision": "FAKE",
+    "p_fake_calibrated": 0.964,
+    "confidence": 0.964,
+    "text_evidence_toward_FAKE": [
+      "w",
+      "n",
+      "l"
+    ],
+    "text_evidence_toward_REAL": [
+      "a"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-centre (top-10 of 49 cells hold 67% of the map)",
+    "p_fake_text_only_view": 0.94,
+    "p_fake_image_only_view": 0.827,
+    "change_if_image_removed": -0.024,
+    "change_if_text_removed": -0.137,
+    "views_disagree": false,
+    "clip_similarity": 0.202,
+    "clip_low_similarity": true,
+    "modalities_used": "text + image",
+    "explanation": "Decision: FAKE (calibrated P(FAKE) = 0.96, confidence 0.96, above the confidence threshold). Title words pushing toward FAKE: w, n, l; toward REAL: a. Removing the image changes P(FAKE) by -0.02; removing the title changes it by -0.14. The image heatmap concentrates in the middle-centre. The text-only and image-only views agree; CLIP image-title similarity is 0.20 (below the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "FAKE (confident, correct)",
+    "id": "8cq858",
+    "title": "comey suddenly realizes entire book just a subconscious defense mechanism to hide his true feelings",
+    "true_label": "FAKE",
+    "true_6way": "Satire/Parody",
+    "decision": "FAKE",
+    "p_fake_calibrated": 0.958,
+    "confidence": 0.958,
+    "text_evidence_toward_FAKE": [
+      "to",
+      "entire",
+      "a"
+    ],
+    "text_evidence_toward_REAL": [
+      "hide",
+      "feelings"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the upper-left (top-10 of 49 cells hold 74% of the map)",
+    "p_fake_text_only_view": 0.952,
+    "p_fake_image_only_view": 0.473,
+    "change_if_image_removed": -0.006,
+    "change_if_text_removed": -0.485,
+    "views_disagree": true,
+    "clip_similarity": 0.305,
+    "clip_low_similarity": false,
+    "modalities_used": "text + image",
+    "explanation": "Decision: FAKE (calibrated P(FAKE) = 0.96, confidence 0.96, above the confidence threshold). Title words pushing toward FAKE: to, entire, a; toward REAL: hide, feelings. Removing the image changes P(FAKE) by -0.01; removing the title changes it by -0.48. The image heatmap concentrates in the upper-left. The text-only and image-only views DISAGREE; CLIP image-title similarity is 0.30 (within the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "UNCERTAIN",
+    "id": "8bezsj",
+    "title": "harvards admission secrets for asians like shielding recipe for coke",
+    "true_label": "REAL",
+    "true_6way": "True",
+    "decision": "UNCERTAIN",
+    "p_fake_calibrated": 0.363,
+    "confidence": 0.637,
+    "text_evidence_toward_FAKE": [
+      "secrets",
+      "for",
+      "harvards"
+    ],
+    "text_evidence_toward_REAL": [
+      "admission",
+      "recipe",
+      "coke"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-left (top-10 of 49 cells hold 84% of the map)",
+    "p_fake_text_only_view": 0.509,
+    "p_fake_image_only_view": 0.542,
+    "change_if_image_removed": 0.146,
+    "change_if_text_removed": 0.179,
+    "views_disagree": false,
+    "clip_similarity": 0.261,
+    "clip_low_similarity": false,
+    "modalities_used": "text + image",
+    "explanation": "Decision: UNCERTAIN (calibrated P(FAKE) = 0.36, confidence 0.64, below the confidence threshold, so no label is given). Title words pushing toward FAKE: secrets, for, harvards; toward REAL: admission, recipe, coke. Removing the image changes P(FAKE) by +0.15; removing the title changes it by +0.18. The image heatmap concentrates in the middle-left. The text-only and image-only views agree; CLIP image-title similarity is 0.26 (within the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "UNCERTAIN",
+    "id": "bpuwwr",
+    "title": "haredi couple in chicago exposed as christian missionaries",
+    "true_label": "REAL",
+    "true_6way": "True",
+    "decision": "UNCERTAIN",
+    "p_fake_calibrated": 0.29,
+    "confidence": 0.71,
+    "text_evidence_toward_FAKE": [
+      "as"
+    ],
+    "text_evidence_toward_REAL": [
+      "missionaries",
+      "couple",
+      "haredi"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-centre (top-10 of 49 cells hold 79% of the map)",
+    "p_fake_text_only_view": 0.27,
+    "p_fake_image_only_view": 0.441,
+    "change_if_image_removed": -0.02,
+    "change_if_text_removed": 0.151,
+    "views_disagree": false,
+    "clip_similarity": 0.258,
+    "clip_low_similarity": false,
+    "modalities_used": "text + image",
+    "explanation": "Decision: UNCERTAIN (calibrated P(FAKE) = 0.29, confidence 0.71, below the confidence threshold, so no label is given). Title words pushing toward FAKE: as; toward REAL: missionaries, couple, haredi. Removing the image changes P(FAKE) by -0.02; removing the title changes it by +0.15. The image heatmap concentrates in the middle-centre. The text-only and image-only views agree; CLIP image-title similarity is 0.26 (within the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "Confident but WRONG",
+    "id": "8tu1ei",
+    "title": "marion crampe",
+    "true_label": "REAL",
+    "true_6way": "True",
+    "decision": "FAKE",
+    "p_fake_calibrated": 0.927,
+    "confidence": 0.927,
+    "text_evidence_toward_FAKE": [
+      "crampe",
+      "marion"
+    ],
+    "text_evidence_toward_REAL": [],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the lower-centre (top-10 of 49 cells hold 79% of the map)",
+    "p_fake_text_only_view": 0.747,
+    "p_fake_image_only_view": 0.778,
+    "change_if_image_removed": -0.18,
+    "change_if_text_removed": -0.15,
+    "views_disagree": false,
+    "clip_similarity": 0.233,
+    "clip_low_similarity": true,
+    "modalities_used": "text + image",
+    "explanation": "Decision: FAKE (calibrated P(FAKE) = 0.93, confidence 0.93, above the confidence threshold). Title words pushing toward FAKE: crampe, marion; toward REAL: none. Removing the image changes P(FAKE) by -0.18; removing the title changes it by -0.15. The image heatmap concentrates in the lower-centre. The text-only and image-only views agree; CLIP image-title similarity is 0.23 (below the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  },
+  {
+    "group": "Confident but WRONG",
+    "id": "bp9s1i",
+    "title": "just ethan carrying eggs in a similar fashion to a new one each days",
+    "true_label": "FAKE",
+    "true_6way": "Imposter",
+    "decision": "REAL",
+    "p_fake_calibrated": 0.225,
+    "confidence": 0.775,
+    "text_evidence_toward_FAKE": [
+      "to",
+      "a",
+      "in"
+    ],
+    "text_evidence_toward_REAL": [
+      "eggs",
+      "carrying",
+      "days"
+    ],
+    "image_evidence": "Grad-CAM for predicted class concentrated in the middle-centre (top-10 of 49 cells hold 76% of the map)",
+    "p_fake_text_only_view": 0.509,
+    "p_fake_image_only_view": 0.218,
+    "change_if_image_removed": 0.284,
+    "change_if_text_removed": -0.008,
+    "views_disagree": true,
+    "clip_similarity": 0.175,
+    "clip_low_similarity": true,
+    "modalities_used": "text + image",
+    "explanation": "Decision: REAL (calibrated P(FAKE) = 0.23, confidence 0.77, above the confidence threshold). Title words pushing toward FAKE: to, a, in; toward REAL: eggs, carrying, days. Removing the image changes P(FAKE) by +0.28; removing the title changes it by -0.01. The image heatmap concentrates in the middle-centre. The text-only and image-only views DISAGREE; CLIP image-title similarity is 0.18 (below the typical range of REAL posts). These are signals about model behaviour, not verification of the claim or evidence of image manipulation."
+  }
+]

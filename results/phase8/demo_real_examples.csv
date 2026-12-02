@@ -1,0 +1,25 @@
+id,true,true_6way,app_decision,reference_decision,app_p_fake,reference_p_fake,abs_diff,sec,toward_FAKE,views_disagree,text
+2h12q4,REAL,True,REAL,REAL,0.1766,0.1763,0.0003,116.35,['my'],True,my friends catching something
+5f4l8z,REAL,True,REAL,REAL,0.0517,0.0518,0.0001,1.04,"['others', 'after']",True,nopd one person dead nine others injured after shooting
+bx10pb,FAKE,Misleading,FAKE,FAKE,0.9641,0.9643,0.0001,1.06,"['w', 'n', 'l']",False,f l e x i b l e w o m a n
+8cq858,FAKE,Satire/Parody,FAKE,FAKE,0.9582,0.958,0.0002,0.99,"['to', 'entire', 'a']",True,comey suddenly realizes entire book just a subconscious
+8bezsj,REAL,True,UNCERTAIN,UNCERTAIN,0.3641,0.3632,0.001,0.95,"['secrets', 'for', 'harvards']",False,harvards admission secrets for asians like shielding re
+bpuwwr,REAL,True,UNCERTAIN,UNCERTAIN,0.2902,0.2899,0.0002,0.84,['as'],False,haredi couple in chicago exposed as christian missionar
+8tu1ei,REAL,True,FAKE,FAKE,0.9274,0.9274,0.0001,0.9,"['crampe', 'marion']",False,marion crampe
+bp9s1i,FAKE,Imposter,REAL,REAL,0.2252,0.225,0.0002,0.96,"['to', 'a', 'in']",True,just ethan carrying eggs in a similar fashion to a new 
+8ke6ae,REAL,True,REAL,REAL,0.0401,0.0401,0.0,0.94,['about'],False,parkland survivors slam trumps tweet about the texas sc
+5h0u5g,FAKE,Satire/Parody,REAL,REAL,0.2315,0.2328,0.0013,0.91,"['of', 'list', 'santas']",False,millions of american adult children registered on santa
+86lio0,FAKE,Misleading,UNCERTAIN,UNCERTAIN,0.4224,0.4207,0.0018,0.97,"['before', 'with', 'on']",False,a young donald trump signing in his jazz band before be
+7eco2x,FAKE,False Connection,FAKE,FAKE,0.9937,0.9937,0.0,1.06,"['we', 'bruce', 'knee']",False,we remember wounded knee artist bruce carter
+4oi7bz,FAKE,Misleading,UNCERTAIN,UNCERTAIN,0.7071,0.7066,0.0005,1.02,"['thats', 'not', 'good']",True,oh poor snake thats not a good place to hide
+1skqjc,REAL,True,UNCERTAIN,UNCERTAIN,0.5921,0.5922,0.0001,0.95,"['snubbed', 'being', 'selfie']",False,michelle obama being snubbed from a selfie with david c
+bgctfp,REAL,True,FAKE,FAKE,0.9873,0.9872,0.0,1.1,['returns'],False,predator returns
+12m5vb,REAL,True,UNCERTAIN,UNCERTAIN,0.438,0.4383,0.0002,1.0,[],True,a hanoi policemans glare
+81irej,FAKE,Misleading,UNCERTAIN,UNCERTAIN,0.2542,0.2532,0.001,1.11,['w'],True,george w bush standing next to shirtless supporter
+5mmg70,FAKE,Misleading,UNCERTAIN,UNCERTAIN,0.5743,0.5753,0.001,0.97,"['bride', 'stilts', 'on']",True,bride on stilts
+c88zt6,REAL,True,REAL,REAL,0.03,0.0299,0.0001,0.93,"['a', 'th', 'doesnt']",False,the hospital i work at doesnt have a th floor
+2ilorc,REAL,True,UNCERTAIN,UNCERTAIN,0.2614,0.2612,0.0002,0.97,"['before', 'security']",True,terrorists caught testing airport security months befor
+cgffnq,REAL,True,REAL,REAL,0.0154,0.0155,0.0001,0.98,"['the', 'end']",False,the way this lemon end formed
+3tfbs7,REAL,True,REAL,REAL,0.0142,0.0142,0.0,0.9,['the'],False,the canals of venice italy
+clzrtj,REAL,True,UNCERTAIN,UNCERTAIN,0.2522,0.2517,0.0005,0.94,"['out', 'my', 'in']",False,a shoe stores sign in my city now spells out hoe
+azsaup,FAKE,Misleading,FAKE,FAKE,0.7834,0.783,0.0004,0.91,"['huge', 'looks']",True,this cake looks huge

@@ -1,0 +1,48 @@
+{
+  "phase4_finetune_minutes": {
+    "text_distilbert": 2.7,
+    "image_resnet50": 6.4
+  },
+  "phase5_feature_extraction_sec": {
+    "train_text_sec": 21.7,
+    "train_image_sec": 103.7,
+    "val_text_sec": 6.0,
+    "val_image_sec": 15.3,
+    "test_text_sec": 1.7,
+    "test_image_sec": 13.7
+  },
+  "phase5_head_costs": [
+    {
+      "model": "text_frozen",
+      "trainable_params": 263682,
+      "mean_train_sec_3seeds": 13.9,
+      "head_inference_ms_per_sample": 0.0047,
+      "frozen_encoder_ms_per_sample": 1.132
+    },
+    {
+      "model": "image_frozen",
+      "trainable_params": 591362,
+      "mean_train_sec_3seeds": 1.9,
+      "head_inference_ms_per_sample": 0.0041,
+      "frozen_encoder_ms_per_sample": 5.111
+    },
+    {
+      "model": "C1_concat",
+      "trainable_params": 854786,
+      "mean_train_sec_3seeds": 6.8,
+      "head_inference_ms_per_sample": 0.0045,
+      "frozen_encoder_ms_per_sample": 6.243
+    },
+    {
+      "model": "C2_xattn",
+      "trainable_params": 1921538,
+      "mean_train_sec_3seeds": 21.1,
+      "head_inference_ms_per_sample": 0.4961,
+      "frozen_encoder_ms_per_sample": 6.243
+    }
+  ],
+  "phase7_generalization_runs": 36,
+  "phase7_generalization_train_sec_total": 233.78000000000003,
+  "gpu": "Tesla T4",
+  "peak_gpu_memory_GB_this_session": 7.07
+}

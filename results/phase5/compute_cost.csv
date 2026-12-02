@@ -1,0 +1,5 @@
+model,trainable_params,mean_train_sec_3seeds,head_inference_ms_per_sample,frozen_encoder_ms_per_sample
+text_frozen,263682,13.9,0.0047,1.132
+image_frozen,591362,1.9,0.0041,5.111
+C1_concat,854786,6.8,0.0045,6.243
+C2_xattn,1921538,21.1,0.4961,6.243

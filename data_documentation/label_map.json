@@ -1,0 +1,21 @@
+{
+  "target_column": "label",
+  "label_1": "FAKE",
+  "label_0": "REAL",
+  "derived_from": "label = 1 - 2_way_label",
+  "original_2_way_label": {
+    "1": "REAL (6_way_label 0 only)",
+    "0": "FAKE (6_way_label 1-5)"
+  },
+  "verification": "Phase 2 cross-tab of 6_way_label vs 2_way_label on all_train.tsv: each 6-way class falls under exactly one 2-way code",
+  "6_way_names_source": "Nakamura et al. 2020 (paper); order consistent with subreddit cross-tab",
+  "6_way_label": {
+    "0": "True",
+    "1": "Satire/Parody",
+    "2": "Misleading Content",
+    "3": "Imposter Content",
+    "4": "Manipulated Content (photoshopbattles comments)",
+    "5": "False Connection"
+  },
+  "UNCERTAIN": "not a dataset class; post-hoc decision rule (Phase 8)"
+}

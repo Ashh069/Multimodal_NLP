@@ -1,0 +1,144 @@
+{
+  "rows_per_split": {
+    "train": 19997,
+    "test": 2986,
+    "val": 2982
+  },
+  "label_per_split": {
+    "train": {
+      "0": 9000,
+      "1": 10997
+    },
+    "val": {
+      "0": 1352,
+      "1": 1630
+    },
+    "test": {
+      "0": 1352,
+      "1": 1634
+    }
+  },
+  "six_way_per_split": {
+    "train": {
+      "0": 9000,
+      "1": 3261,
+      "2": 3868,
+      "3": 967,
+      "4": 967,
+      "5": 1934
+    },
+    "val": {
+      "0": 1352,
+      "1": 471,
+      "2": 579,
+      "3": 145,
+      "4": 145,
+      "5": 290
+    },
+    "test": {
+      "0": 1352,
+      "1": 474,
+      "2": 580,
+      "3": 145,
+      "4": 145,
+      "5": 290
+    }
+  },
+  "subreddit_per_split": {
+    "train": {
+      "mildlyinteresting": 1125,
+      "pic": 1125,
+      "nottheonion": 1125,
+      "neutralnews": 1125,
+      "usnews": 1125,
+      "upliftingnews": 1125,
+      "usanews": 1125,
+      "photoshopbattles": 1125,
+      "fakehistoryporn": 967,
+      "fakealbumcovers": 967,
+      "confusing_perspective": 967,
+      "pareidolia": 967,
+      "psbattle_artwork": 967,
+      "propagandaposters": 967,
+      "misleadingthumbnails": 967,
+      "satire": 967,
+      "theonion": 967,
+      "subredditsimulator": 967,
+      "savedyouaclick": 967,
+      "waterfordwhispersnews": 360
+    },
+    "val": {
+      "mildlyinteresting": 169,
+      "pic": 169,
+      "nottheonion": 169,
+      "neutralnews": 169,
+      "usnews": 169,
+      "upliftingnews": 169,
+      "usanews": 169,
+      "photoshopbattles": 169,
+      "psbattle_artwork": 145,
+      "fakealbumcovers": 145,
+      "confusing_perspective": 145,
+      "pareidolia": 145,
+      "theonion": 145,
+      "propagandaposters": 145,
+      "misleadingthumbnails": 145,
+      "satire": 145,
+      "savedyouaclick": 145,
+      "subredditsimulator": 145,
+      "fakehistoryporn": 144,
+      "waterfordwhispersnews": 36
+    },
+    "test": {
+      "mildlyinteresting": 169,
+      "pic": 169,
+      "nottheonion": 169,
+      "neutralnews": 169,
+      "usnews": 169,
+      "upliftingnews": 169,
+      "usanews": 169,
+      "photoshopbattles": 169,
+      "fakehistoryporn": 145,
+      "fakealbumcovers": 145,
+      "confusing_perspective": 145,
+      "pareidolia": 145,
+      "psbattle_artwork": 145,
+      "propagandaposters": 145,
+      "misleadingthumbnails": 145,
+      "satire": 145,
+      "theonion": 145,
+      "subredditsimulator": 145,
+      "savedyouaclick": 145,
+      "waterfordwhispersnews": 39
+    }
+  },
+  "train_token_percentiles": {
+    "p50": 12.0,
+    "p90": 20.0,
+    "p95": 24.0,
+    "p99": 36.0,
+    "p100": 64.0
+  },
+  "max_len": 48,
+  "pct_truncated": {
+    "test": 0.4,
+    "train": 0.23,
+    "val": 0.13
+  },
+  "final_image_median_wh": {
+    "train": {
+      "final_w": 320.0,
+      "final_h": 217.0
+    },
+    "val": {
+      "final_w": 320.0,
+      "final_h": 219.0
+    },
+    "test": {
+      "final_w": 320.0,
+      "final_h": 224.0
+    }
+  },
+  "total_image_mb": 517.9,
+  "seed": 42
+}

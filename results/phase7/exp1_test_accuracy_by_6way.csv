@@ -1,0 +1,7 @@
+,n,"Text-only, DistilBERT (fine-tuned, P4)","Image-only, ResNet-50 (layer4 fine-tuned, P4)","Text-only, frozen DistilBERT + head (mean of 3)","Image-only, frozen ResNet-50 + head (mean of 3)",Fusion C1: concatenation (mean of 3),Fusion C2: cross-attention (mean of 3)
+True,1352,0.785,0.736,0.746,0.644,0.765,0.78
+Satire/Parody,474,0.795,0.637,0.769,0.637,0.782,0.733
+Misleading,580,0.797,0.603,0.782,0.733,0.791,0.757
+Imposter,145,0.745,0.634,0.789,0.651,0.747,0.736
+Manipulated,145,0.89,0.621,0.929,0.708,0.874,0.876
+False Connection,290,0.921,0.797,0.913,0.809,0.93,0.928

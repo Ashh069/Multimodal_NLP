@@ -1,0 +1,28 @@
+{
+  "text+image": {
+    "T": 1.28,
+    "tau": 0.755,
+    "val_accuracy_all": 0.8024815560026828,
+    "val_coverage": 0.5902079141515761,
+    "val_selective_accuracy": 0.9011363636363636
+  },
+  "text only": {
+    "T": 0.81,
+    "tau": 0.765,
+    "val_accuracy_all": 0.7723004694835681,
+    "val_coverage": 0.5251509054325956,
+    "val_selective_accuracy": 0.9003831417624522
+  },
+  "image only": {
+    "T": 1.79,
+    "tau": 0.86,
+    "val_accuracy_all": 0.6797451374916164,
+    "val_coverage": 0.10529845741113347,
+    "val_selective_accuracy": 0.910828025477707
+  },
+  "phase6_check": {
+    "T": 1.28,
+    "tau": 0.755,
+    "matches": true
+  }
+}

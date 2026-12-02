@@ -1,0 +1,9 @@
+{
+  "clip_low_threshold_valREAL_p10": 0.24746982753276825,
+  "test_auc_lowsim_vs_FAKE": 0.6789300315774989,
+  "test_auc_disagreement_score_vs_error": 0.5038752795968415,
+  "disagree_rate": 0.38948425987943736,
+  "c1_acc_when_views_disagree": 0.6981943250214961,
+  "c1_acc_when_views_agree": 0.8469555677454745,
+  "uncertain_rate_when_disagree": 0.649183147033534
+}

@@ -1,0 +1,8 @@
+{
+  "train_text_sec": 21.7,
+  "train_image_sec": 103.7,
+  "val_text_sec": 6.0,
+  "val_image_sec": 15.3,
+  "test_text_sec": 1.7,
+  "test_image_sec": 13.7
+}

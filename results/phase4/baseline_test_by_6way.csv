@@ -1,0 +1,7 @@
+,n,text_acc,image_acc
+True,1352,0.785,0.736
+Satire/Parody,474,0.795,0.637
+Misleading,580,0.797,0.603
+Imposter,145,0.745,0.634
+Manipulated,145,0.89,0.621
+False Connection,290,0.921,0.797

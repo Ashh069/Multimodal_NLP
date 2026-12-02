@@ -1,0 +1,7 @@
+cls,n,uncertain_rate,acc_all,acc_accepted
+False Connection,290.0,0.252,0.921,0.982
+Imposter,145.0,0.366,0.724,0.761
+Manipulated,145.0,0.372,0.869,0.934
+Misleading,580.0,0.488,0.791,0.896
+Satire/Parody,474.0,0.432,0.778,0.866
+True,1352.0,0.417,0.762,0.874

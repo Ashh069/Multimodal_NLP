@@ -1,0 +1,17 @@
+case,status,mode,decision,p_fake,message / notes
+text + valid image,ok,text+image,REAL,0.176,
+empty text + valid image,ok,image only,UNCERTAIN,0.186,"Only one modality was available. The model used its learned 'missing text' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+text + no image,ok,text only,FAKE,0.8,"Only one modality was available. The model used its learned 'missing image' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+both missing,error,,,,"Please provide a headline/caption, a valid image, or both. "
+"whitespace-only text, no image",error,,,,"Please provide a headline/caption, a valid image, or both. "
+punctuation-only text + image,ok,image only,UNCERTAIN,0.186,"The text contained no usable English letters or digits after cleaning (the model was trained on lower-case, punctuation-free titles), so it was treated as missing. | Only one modality was available. The model used its learned 'missing text' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+"non-Latin/emoji text, no image",error,,,,"Please provide a headline/caption, a valid image, or both. The text contained no usable English letters or digits after cleaning (the model was trained on lower-case, punctuation-free titles), so it was treated as missing."
+text + corrupt image file,ok,text only,FAKE,0.8,"The uploaded file could not be read as an image (UnidentifiedImageError), so it was ignored. | Only one modality was available. The model used its learned 'missing image' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+text + non-image file,ok,text only,FAKE,0.8,"The uploaded file could not be read as an image (UnidentifiedImageError), so it was ignored. | Only one modality was available. The model used its learned 'missing image' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+text + 10x10 image,ok,text only,FAKE,0.8,"The image is too small (10x10 px; minimum 32 px), so it was ignored. | Only one modality was available. The model used its learned 'missing image' embedding (trained with modality dropout), with a confidence threshold for this mode set on validation data."
+text + RGBA PNG,ok,text+image,REAL,0.176,
+text + grayscale JPEG,ok,text+image,UNCERTAIN,0.258,
+text + 4000x3000 image,ok,text+image,REAL,0.233,
+very long text + image,ok,text+image,UNCERTAIN,0.392,The text is longer than 48 tokens; only the first 48 were used.
+"None text, None image",error,,,,"Please provide a headline/caption, a valid image, or both. "
+non-string text (number) + image,ok,text+image,REAL,0.145,

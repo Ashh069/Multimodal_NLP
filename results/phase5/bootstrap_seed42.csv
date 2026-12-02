@@ -1,0 +1,9 @@
+A,B,diff_macro_f1,ci_low,ci_high,CI_excludes_0
+C1_concat,text_frozen,0.0058,-0.0092,0.0207,False
+C1_concat,image_frozen,0.1072,0.0892,0.1262,True
+C2_xattn,text_frozen,-0.0007,-0.0156,0.0143,False
+C2_xattn,image_frozen,0.1007,0.0829,0.1191,True
+C2_xattn,C1_concat,-0.0066,-0.0207,0.0067,False
+C1_concat,P4_text,-0.0163,-0.0321,-0.0014,True
+C2_xattn,P4_text,-0.0228,-0.0359,-0.0088,True
+text_frozen,P4_text,-0.0221,-0.0349,-0.0095,True
