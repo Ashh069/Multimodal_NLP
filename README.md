@@ -40,7 +40,7 @@ fakeddit-multimodal/
 
 ## Setup and reproduction
 
-See the notebooks in order (01 → 03 → 04 → 05 → 06 → 07 → 08). Each mounts Google Drive and expects `BASE = /content/drive/MyDrive/<your folder>/fakeddit_work`. Full details, timings and the demo launch command are in this README's earlier revision / the project report.
+See the notebooks in order (01 → 03 → 04 → 05 → 06 → 07 → 08). Each mounts Google Drive and expects `BASE = /content/drive/MyDrive/<your folder>/fakeddit_work`.
 
 ## Citation
 
